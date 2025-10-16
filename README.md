@@ -5,24 +5,24 @@ A zero-to-hero journey to become a Cybersecurity Engineer.
 
 Welcome to my cybersecurity study repository! This space documents my progress through certifications, technical skills, and hands-on projects.
 
-## 📚 Certifications
+# 📚 Certifications
 - Network+
 - Security+
 - SOC Level 1 (TryHackMe)
 
-## 💻 Technical Skills
+# 💻 Technical Skills
 - Linux (OverTheWire Bandit)
 - Python (Network Scanner)
 
-## 🏠 HomeLab
+# 🏠 HomeLab
 - VirtualBox VM setup
 - DNS Server installation
 - pfSense/UniFi exploration
 
-## 📁 Repo Structure
+# 📁 Repo Structure
 See individual folders for detailed documentation and code.
 
-## 🛠️ Tools Used
+# 🛠️ Tools Used
 - ProfessorMesser.com
 - TryHackMe.com
 - OverTheWire.org
